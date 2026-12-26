@@ -17,7 +17,7 @@ A Chrome Manifest V3 extension for instant On-Page SEO auditing, live tracking I
 
 ## Screenshots
 
-Screenshots can be placed in `docs/screenshots/`. None are included in this repository yet.
+<img width="344" height="404" alt="Marketer Inspector v3.2 Audit tab showing weighted On-Page SEO score and prioritized warnings" src="https://github.com/user-attachments/assets/970bde25-d921-4d2b-9831-c2b2a368e0b4" />
 
 ## Permissions & Privacy
 
