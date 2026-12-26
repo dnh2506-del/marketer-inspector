@@ -1,13 +1,22 @@
 {
   "manifest_version": 3,
   "name": "Marketer Inspector",
-  "version": "2.1",
-  "description": "Soi Font chữ, SEO, Meta Pixel/GA4/GTM, Hút mã màu & Tải ảnh trên mọi trang web.",
+  "version": "3.2",
+  "description": "Soi Font chu, SEO, Tracking ID that (GA4/Ads/GTM/Meta/TikTok), Hut mau & Tai anh an toan.",
   "permissions": [
     "activeTab",
     "scripting",
-    "storage"
+    "storage",
+    "downloads"
   ],
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+M"
+      },
+      "description": "Mở nhanh Marketer Inspector"
+    }
+  },
   "action": {
     "default_popup": "popup.html",
     "default_icon": {
